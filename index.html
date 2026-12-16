@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>לשכת נחשון מס' 88 | הבנייה החופשית כמסע של חיים</title>
+    <!-- טעינת Tailwind CSS לעיצוב רספונסיבי ומודרני -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- טעינת גופנים מבית Google Fonts בעברית (Rubik לטקסטים ו-Frank Ruhl Libre לכותרות) -->
+    <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Rubik:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        // הגדרת ערכות צבע וגופנים מותאמים אישית עבור Tailwind
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        masonNavy: '#0a192f',
+                        masonDarkNavy: '#050c16',
+                        masonGold: '#d4af37',
+                        masonLightGold: '#f3e5ab',
+                    },
+                    fontFamily: {
+                        sans: ['Rubik', 'sans-serif'],
+                        serif: ['Frank Ruhl Libre', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* גלילה חלקה לעוגנים בדף */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Rubik', sans-serif;
+        }
+        h1, h2, h3, .serif-heading {
+            font-family: 'Frank Ruhl Libre', serif;
+        }
+        /* אפקט מעבר צבע מוזהב לטקסט */
+        .gold-text-gradient {
+            background: linear-gradient(to right, #f3e5ab, #d4af37, #b59410);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 selection:bg-masonGold selection:text-masonNavy">
+
+    <!-- תיבת הודעות פנימית להחלפת התראות דפדפן מובנות -->
+    <div id="custom-message-box" class="hidden fixed inset-0 z-[100] flex items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+        <div class="bg-masonNavy border border-masonGold/50 rounded-2xl max-w-md w-full p-6 text-center shadow-2xl">
+            <h3 class="text-xl font-bold text-masonLightGold mb-3">הטמעת וידאו ב-Wix</h3>
+            <p id="custom-message-text" class="text-sm text-slate-300 leading-relaxed mb-6"></p>
+            <button onclick="closeMessageBox()" class="bg-masonGold hover:bg-masonLightGold text-masonNavy font-bold px-6 py-2.5 rounded-lg text-sm transition-colors">
+                הבנתי, תודה
+            </button>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-masonNavy/95 backdrop-blur-md border-b border-masonGold/20 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-3">
+                <!-- סמלי הלשכה והלשכה הגדולה עם מנגנון גיבוי במקרה של שגיאת טעינה -->
+                <div class="flex items-center gap-2 shrink-0">
+                    <img src="assets/nahshon88-emblem.png" alt="לוגו לשכת נחשון 88" class="w-12 h-12 rounded-full border-2 border-masonGold bg-masonDarkNavy object-contain shadow-md" onerror="this.onerror=null; this.src='https://placehold.co/100x100/0a192f/d4af37?text=88';">
+                    <img src="assets/grand-lodge-israel.png" alt="לוגו הלשכה הגדולה למדינת ישראל" class="w-12 h-12 rounded-full border border-masonGold/50 bg-white object-contain shadow-md" onerror="this.onerror=null; this.src='https://placehold.co/100x100/ffffff/0a192f?text=GL';">
+                </div>
+                <div>
+                    <h1 class="text-lg font-bold tracking-wider text-masonLightGold">לשכת נחשון 88</h1>
+                    <p class="text-xs text-slate-400">בחסות הלשכה הגדולה למדינת ישראל</p>
+                </div>
+            </div>
+            <a href="https://forms.gle/kqsT6fXP2uafX4Nt5" target="_blank" rel="noopener noreferrer" class="bg-masonGold hover:bg-masonLightGold text-masonNavy font-bold px-4 py-2.5 rounded text-sm transition-all duration-300 transform hover:-translate-y-0.5 shadow-md shadow-masonGold/10 shrink-0">
+                הגש מועמדות
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[85vh] flex items-center justify-center bg-gradient-to-b from-masonNavy via-slate-950 to-slate-950 overflow-hidden py-16">
+        <!-- אלמנטי רקע מופשטים באווירה מסונית -->
+        <div class="absolute inset-0 opacity-5 pointer-events-none">
+            <div class="absolute top-10 right-10 w-96 h-96 rounded-full bg-masonGold blur-3xl"></div>
+            <div class="absolute bottom-10 left-10 w-96 h-96 rounded-full bg-masonGold blur-3xl"></div>
+        </div>
+        
+        <div class="relative max-w-4xl mx-auto px-4 text-center z-10">
+            <span class="inline-block bg-masonGold/10 text-masonGold border border-masonGold/30 text-xs px-3 py-1.5 rounded-full mb-6 tracking-widest uppercase">
+                בונים חופשיים קדמונים ומקובלים
+            </span>
+            <h2 class="text-4xl md:text-6xl font-bold leading-tight text-white mb-6">
+                מעבר לסמלים:<br>
+                <span class="gold-text-gradient">היכרות עם הבנייה החופשית כמסע של חיים</span>
+            </h2>
+            <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto mb-10 leading-relaxed font-light">
+                לשכת "נחשון" מס' 88 היא בית מסוני חי, לומד ופועל. אנו מחברים בין מורשת עתיקת יומין לבין רוח הנאורות החדשה, ומזמינים אותך לעבוד על האבן הגולמית שבתוכך.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#video-section" class="w-full sm:w-auto bg-masonGold hover:bg-masonLightGold text-masonNavy font-bold px-8 py-3.5 rounded text-base transition-all duration-300 shadow-lg shadow-masonGold/20">
+                    צפה בסרטון ההסבר
+                </a>
+                <a href="https://forms.gle/kqsT6fXP2uafX4Nt5" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto border border-masonGold text-masonGold hover:bg-masonGold/10 font-medium px-8 py-3.5 rounded text-base transition-all duration-300">
+                    טופס השארת פרטים
+                </a>
+            </div>
+            
+            <div class="mt-16 flex flex-wrap items-center justify-center gap-6 md:gap-8 text-xs text-slate-500 border-t border-slate-900 pt-8">
+                <div>נוסדה ב-2013</div>
+                <div class="w-1.5 h-1.5 bg-masonGold rounded-full hidden sm:block"></div>
+                <div>היכל בבני ברק</div>
+                <div class="w-1.5 h-1.5 bg-masonGold rounded-full hidden sm:block"></div>
+                <div>לשכת בת מס' 88</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video-section" class="py-20 bg-slate-900 border-y border-slate-800">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold text-masonLightGold mb-3">מילה מנשיא הלשכה ויו"ר ועדת קבלת האחים</h2>
+                <p class="text-slate-400 max-w-xl mx-auto text-sm md:text-base">הקדש 90 שניות כדי להבין את המשמעות, את האווירה ואת הדרך שבה אנו פועלים כלשכה.</p>
+            </div>
+            
+            <!-- מסגרת הווידאו עם לוגו הלשכה כרקע ממלא מקום -->
+            <div class="relative aspect-video rounded-xl overflow-hidden border-2 border-masonGold/30 bg-slate-950 shadow-2xl group flex items-center justify-center">
+                <img src="assets/nahshon88-emblem.png" alt="לוגו לשכת נחשון 88" class="absolute inset-0 w-full h-full object-contain p-8 opacity-20 transition-opacity duration-300 group-hover:opacity-30 pointer-events-none" onerror="this.style.display='none';">
+                
+                <div class="absolute inset-0 bg-gradient-to-tr from-masonNavy/85 via-slate-950/60 to-transparent flex flex-col justify-between p-6">
+                    <div class="self-end bg-masonDarkNavy/90 text-masonGold text-xs px-3 py-1 rounded border border-masonGold/30 shadow">
+                        סרטון רשמי (90 שניות)
+                    </div>
+                    <div class="self-center my-auto">
+                        <button type="button" onclick="openMessageBox('באתר ה-Wix כאן יוטמע הנגן המובנה שלכם עם סרטון ה-90 שניות של נשיא הלשכה ויו״ר ועדת קבלת האחים.')" aria-label="נגן סרטון הסבר" class="w-16 h-16 rounded-full bg-masonGold hover:bg-masonLightGold text-masonNavy flex items-center justify-center shadow-xl transition-transform duration-300 transform group-hover:scale-110">
+                            <!-- אייקון הפעלה וקטורי -->
+                            <svg class="w-8 h-8 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="text-slate-300 text-sm font-light text-center bg-slate-950/40 backdrop-blur-sm py-2 px-4 rounded-lg max-w-lg mx-auto border border-white/5">
+                        "הבנייה החופשית לוקחת אדם טוב, ועוזרת לו להיות טוב יותר."
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-slate-950">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-masonGold text-sm font-semibold tracking-wider block mb-2">אנושיות, אחווה ולמידה</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-white">מי אנחנו? לשכת נחשון 88</h2>
+                    <p class="text-slate-300 leading-relaxed mb-4 font-light">
+                        לשכת "נחשון" היא גוף של בונים חופשיים, הפועל תחת חסותה של <strong>"הלשכה הגדולה למדינת ישראל של בונים חופשיים קדמונים ומקובלים"</strong>. הלשכה הוקמה בשנת 2013, ומונה כיום כ-15 אחים פעילים המגיעים מתחומי עיסוק ורקעים מגוונים.
+                    </p>
+                    <p class="text-slate-300 leading-relaxed mb-6 font-light">
+                        בנוסף לעבודה הפילוסופית והטקסית בהיכל בבני ברק, אנו שמים דגש מיוחד על <strong>פעילות חברתית ענפה המשתפת את בנות זוגנו ובני המשפחה שלנו</strong>. פעם בחודש אנו נפגשים יחד לארוחת ערב חגיגית והרצאה ("שולחן לבן"), וכן עורכים ערבי אחווה בבתי החברים, טיולים משותפים בארץ ובחו"ל ומסיבות.
+                    </p>
+                    <div class="border-r-4 border-masonGold pr-4 py-2 bg-slate-900/50 rounded-l">
+                        <p class="text-sm text-masonLightGold font-serif italic">
+                            "רבים יעברו והדעת תגדל" (סיר פרנסיס בייקון) - אנו מאמינים כי אדם לומד הוא אדם צנוע, פתוח ואחראי יותר.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-masonNavy to-slate-900 p-8 rounded-2xl border border-masonGold/20 shadow-xl relative">
+                    <div class="absolute -top-4 -left-4 w-12 h-12 border-t-2 border-l-2 border-masonGold"></div>
+                    <div class="absolute -bottom-4 -right-4 w-12 h-12 border-b-2 border-r-2 border-masonGold"></div>
+                    
+                    <h3 class="text-xl font-bold text-masonGold mb-4">מדוע להצטרף אלינו?</h3>
+                    <ul class="space-y-4 text-sm text-slate-300">
+                        <li class="flex items-start gap-3">
+                            <span class="text-masonGold mt-1">✔</span>
+                            <span><strong>אי של שפיות:</strong> מקום שבו מניחים את הפוליטיקה והמחלוקות בחוץ, ונפגשים כאדם אל אדם.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-masonGold mt-1">✔</span>
+                            <span><strong>חיבור משפחתי:</strong> פעילות קבועה וחמה המשלבת את בנות הזוג של האחים.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-masonGold mt-1">✔</span>
+                            <span><strong>עבודה על המידות:</strong> עיבוד הדרגתי של האבן הגולמית שבנו – לשיפור עצמנו ותרומה לחברה.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seven Values Section -->
+    <section class="py-20 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-masonGold text-xs uppercase tracking-widest">תשתית רעיונית של מוסר</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-white mt-2">שבעת ערכי הליבה שלנו</h2>
+                <p class="text-slate-400 max-w-xl mx-auto mt-3 text-sm md:text-base">ערכים המשלימים, מאזנים ומשרטטים יחד את דמות הבונה החופשי בלשכת נחשון 88.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- ערך 1 -->
+                <div class="bg-slate-950 p-6 rounded-xl border border-slate-800 hover:border-masonGold/30 transition-all duration-300 text-center">
+                    <div class="w-12 h-12 rounded-lg bg-masonGold/10 flex items-center justify-center text-masonGold mb-4 font-serif text-xl font-bold mx-auto">1</div>
+                    <h3 class="text-lg font-bold text-masonLightGold mb-2">חירות</h3>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed">החופש לחשוב, להאמין ולפעול מתוך מצפון, המתחיל בראש ובראשונה ביכולת של האדם לשלוט ביצריו ובפחדיו הפנימיים.</p>
+                </div>
+                <!-- ערך 2 -->
+                <div class="bg-slate-950 p-6 rounded-xl border border-slate-800 hover:border-masonGold/30 transition-all duration-300 text-center">
+                    <div class="w-12 h-12 rounded-lg bg-masonGold/10 flex items-center justify-center text-masonGold mb-4 font-serif text-xl font-bold mx-auto">2</div>
+                    <h3 class="text-lg font-bold text-masonLightGold mb-2">אחווה</h3>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed">ההכרה כי אין האדם נבנה לבדו. מקום שבו האחים מחזקים ותומכים זה בזה מתוך חמלה, הקשבה וכבוד הדדי אמיתי.</p>
+                </div>
+                <!-- ערך 3 -->
+                <div class="bg-slate-950 p-6 rounded-xl border border-slate-800 hover:border-masonGold/30 transition-all duration-300 text-center">
+                    <div class="w-12 h-12 rounded-lg bg-masonGold/10 flex items-center justify-center text-masonGold mb-4 font-serif text-xl font-bold mx-auto">3</div>
+                    <h3 class="text-lg font-bold text-masonLightGold mb-2">שוויון</h3>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed">הכרה בערכו האנושי השווה של כל אדם. בתוך הלשכה כולנו עומדים "על הפלס" ללא קשר למעמד, כסף או תארים חיצוניים.</p>
+                </div>
+                <!-- ערך 4 -->
+                <div class="bg-slate-950 p-6 rounded-xl border border-slate-800 hover:border-masonGold/30 transition-all duration-300 text-center">
+                    <div class="w-12 h-12 rounded-lg bg-masonGold/10 flex items-center justify-center text-masonGold mb-4 font-serif text-xl font-bold mx-auto">4</div>
+                    <h3 class="text-lg font-bold text-masonLightGold mb-2">השכלה</h3>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed">העמדת הלימוד והחקירה במרכז חיינו הרעיוניים: פילוסופיה, היסטוריה, מדע וטכנולוגיה. ככל שהדעת גדלה, כך נדרשת יותר ענווה.</p>
+                </div>
+                <!-- ערך 5 -->
+                <div class="bg-slate-950 p-6 rounded-xl border border-slate-800 hover:border-masonGold/30 transition-all duration-300 text-center">
+                    <div class="w-12 h-12 rounded-lg bg-masonGold/10 flex items-center justify-center text-masonGold mb-4 font-serif text-xl font-bold mx-auto">5</div>
+                    <h3 class="text-lg font-bold text-masonLightGold mb-2">צדק</h3>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed">השאיפה להעמיד את הדברים על תיקונם. יושר פנימי וחיצוני מול משפחתנו, עבודתנו, קהילתנו וכלפי עצמנו.</p>
+                </div>
+                <!-- ערך 6 -->
+                <div class="bg-slate-950 p-6 rounded-xl border border-slate-800 hover:border-masonGold/30 transition-all duration-300 text-center">
+                    <div class="w-12 h-12 rounded-lg bg-masonGold/10 flex items-center justify-center text-masonGold mb-4 font-serif text-xl font-bold mx-auto">6</div>
+                    <h3 class="text-lg font-bold text-masonLightGold mb-2">צדקה</h3>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed">ביטוי מעשי לאחווה אנושית – נתינת זמן, עצה טובה, תמיכה וסיוע למי שנמצא בעת צרה או זקוק להושטת יד.</p>
+                </div>
+            </div>
+            
+            <!-- ערך 7 -->
+            <div class="max-w-2xl mx-auto text-center mt-12 bg-slate-950 p-6 rounded-xl border border-masonGold/10">
+                <span class="text-masonGold font-serif text-2xl font-bold">7</span>
+                <h3 class="text-lg font-bold text-masonLightGold mb-2">אמת</h3>
+                <p class="text-sm text-slate-400 font-light leading-relaxed">האמת היא המצפן שלנו. היא דורשת חיים של יושר פנימי מוחלט, אומץ מוסרי ונכונות בלתי פוסקת להסתכל על עצמנו בכנות ולתקן את הטעון שיפור.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Is it for you & The Process -->
+    <section class="py-20 bg-slate-950">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-masonGold text-xs uppercase tracking-widest">שקיפות מוחלטת והתאמה</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-white mt-2">תהליך הקבלה והתאמה ללשכה</h2>
+                <p class="text-slate-400 max-w-xl mx-auto mt-3 text-sm md:text-base">הבנייה החופשית אינה מתאימה לכל אחד, ואיננו עוסקים בגיוס אקטיבי. הבחירה היא תמיד שלך.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Requirements -->
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800">
+                    <h3 class="text-xl font-bold text-masonLightGold mb-6 border-b border-slate-800 pb-3">תנאי סף לקבלה (חוקת המסדר)</h3>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-masonGold/10 text-masonGold flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">1</div>
+                            <div>
+                                <h4 class="font-bold text-slate-200 text-sm">גבר</h4>
+                                <p class="text-xs text-slate-400 mt-1">הלשכה פועלת במסגרת גברית מסורתית. אנו מסייעים לנשים המעוניינות בכך להקים מסגרת נפרדת.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-masonGold/10 text-masonGold flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">2</div>
+                            <div>
+                                <h4 class="font-bold text-slate-200 text-sm">גיל 21 ומעלה</h4>
+                                <p class="text-xs text-slate-400 mt-1">או מעל גיל 18 לבנו של בונה חופשי (המכונה גם "לואיס").</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-masonGold/10 text-masonGold flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">3</div>
+                            <div>
+                                <h4 class="font-bold text-slate-200 text-sm">אמונה בכוח עליון</h4>
+                                <p class="text-xs text-slate-400 mt-1">אמונה בישות עליונה מכל זרם או דת. איננו מקבלים אתאיסטים.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-masonGold/10 text-masonGold flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">4</div>
+                            <div>
+                                <h4 class="font-bold text-slate-200 text-sm">יציבות פיננסית</h4>
+                                <p class="text-xs text-slate-400 mt-1">יכולת לעמוד בדמי החבר השנתיים ותשלומי החובה ללא פגיעה במשפחה ובפרנסה.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Process Steps -->
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800">
+                    <h3 class="text-xl font-bold text-masonLightGold mb-6 border-b border-slate-800 pb-3">שלבי תהליך ההצטרפות</h3>
+                    
+                    <div class="relative border-r border-slate-800 pr-4 space-y-6">
+                        <div class="relative">
+                            <span class="absolute -right-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-masonGold"></span>
+                            <h4 class="font-bold text-slate-200 text-sm">שלב א': פנייה וסינון ראשוני</h4>
+                            <p class="text-xs text-slate-400 mt-1">שיחה טלפונית ראשונית עם יו"ר ועדת קבלת אחים לבדיקת כוונות ראשוניות.</p>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -right-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-masonGold"></span>
+                            <h4 class="font-bold text-slate-200 text-sm">שלב ב': קבוצת "בונים לעתיד"</h4>
+                            <p class="text-xs text-slate-400 mt-1">קבוצת וואטסאפ דיסקרטית למתעניינים לצורך קבלת תכנים והדרכות למידה (כמו מפגשי זום).</p>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -right-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-masonGold"></span>
+                            <h4 class="font-bold text-slate-200 text-sm">שלב ג': מפגשים חברתיים ("שולחן לבן")</h4>
+                            <p class="text-xs text-slate-400 mt-1">השתתפות בלפחות 3 מפגשי "שולחן לבן" ואירועים חברתיים להיכרות הדדית של האחים עימך.</p>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -right-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-masonGold"></span>
+                            <h4 class="font-bold text-slate-200 text-sm">שלב ד': ביקור בית ותיאום ציפיות</h4>
+                            <p class="text-xs text-slate-400 mt-1">פגישה רשמית בביתך עם צוות חוקרים ובנוכחות בת הזוג (אם ישנה), לצורך הסבר וקבלת ברכתה.</p>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -right-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-masonGold"></span>
+                            <h4 class="font-bold text-slate-200 text-sm">שלב ה': הצבעה חשאית וקידושין</h4>
+                            <p class="text-xs text-slate-400 mt-1">הצבעה בקלפי חשאית בלשכה פתוחה על ידי רבי-בונים. מעבר ההצבעה מוביל לטקס החניכה הטקסי.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-20 bg-slate-900 border-y border-slate-800">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="text-masonGold text-xs uppercase tracking-widest">שקיפות פיננסית</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mt-1">שקיפות מלאה: השתתפות כספית</h2>
+            </div>
+
+            <div class="bg-slate-950 p-8 rounded-2xl border border-masonGold/20 shadow-2xl space-y-6">
+                <p class="text-slate-300 leading-relaxed font-light text-sm md:text-base">
+                    הבנייה החופשית אינה נהנית מתמיכה כספית חיצונית של שום גורם, והיא ממומנת באופן בלעדי ודמוקרטי על ידי חבריה בלבד. אנו מאמינים בשקיפות מלאה מתוך כבוד הדדי, במטרה להבהיר את מהות ההשתתפות הכספית:
+                </p>
+
+                <div class="space-y-4 pt-2">
+                    <div class="border-r-2 border-masonGold pr-4">
+                        <h3 class="font-bold text-masonLightGold text-base">דמי חבר שוטפים (שנתיים)</h3>
+                        <p class="text-slate-400 text-xs md:text-sm mt-1 font-light leading-relaxed">
+                            משמשים לכיסוי הפעילות השוטפת של הלשכה, לרבות תחזוקת ההיכל בו אנו מתכנסים, ארוחות הערב המשותפות ("השולחן הלבן"), הרצאות התוכן והאירועים החברתיים, לצד השתתפות באגרות המסדר הארצי של הלשכה הגדולה.
+                        </p>
+                    </div>
+
+                    <div class="border-r-2 border-masonGold pr-4">
+                        <h3 class="font-bold text-masonLightGold text-base">תשלום חד-פעמי להצטרפות</h3>
+                        <p class="text-slate-400 text-xs md:text-sm mt-1 font-light leading-relaxed">
+                            משולם פעם אחת בלבד בעת הקבלה למסדר. תשלום זה מיועד לאגרות הקידושין, השתתפות בקרן הבניין של המסדר, וכן עבור ציוד אישי וייחודי המוענק לאח החדש עם כניסתו (כגון ערכת ספרים, כפפות מסורתיות ועזרי טקסים).
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 p-6 rounded-xl border border-slate-800 mt-6">
+                    <h3 class="font-bold text-masonGold text-base mb-2">איך מתבצע תהליך הגבייה?</h3>
+                    <p class="text-slate-300 text-xs md:text-sm font-light leading-relaxed">
+                        השתתפות כספית נגבית אך ורק לאחר שהמועמד עבר בהצלחה את שלב ההצבעה החשאית בקלפי על ידי אחי הלשכה, ומהווה תנאי לקביעת תאריך טקס הקידושין. הלשכה מאפשרת פריסה לתשלומים נוחים, ומצטרפים במהלך השנה משלמים חלק יחסי בלבד. מטרתנו היא לאפשר פעילות עשירה ומשגשגת, תוך שמירה על הגינות ושקיפות מלאה.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-slate-950">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-masonGold text-xs uppercase tracking-widest">מנפצים את המיתוסים</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-white mt-2">שאלות נפוצות</h2>
+                <p class="text-slate-400 max-w-xl mx-auto mt-3 text-sm">הבנייה החופשית מעוררת סקרנות רבה מזה מאות שנים. הנה כמה תשובות כנות המעמידות דברים על דיוקם.</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-slate-900 rounded-lg border border-slate-800 overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full text-right p-5 flex items-center justify-between hover:bg-slate-800/50 transition-colors">
+                        <span class="font-bold text-sm md:text-base text-slate-200">האם הבונים החופשיים הם אגודה סודית?</span>
+                        <span class="text-masonGold text-xl shrink-0 transition-transform duration-300 transform">+</span>
+                    </button>
+                    <div class="faq-content hidden p-5 pt-0 text-xs md:text-sm text-slate-400 leading-relaxed border-t border-slate-800/50">
+                        הדבר רחוק מן המציאות. הבניינים שלנו בכל הערים המובילות בעולם משולטים בצורה גלויה ונושאים את סמל המחוגה והזווית הישרה. אנו מופיעים באופן גלוי באירועי צדקה ובמפעלים קהילתיים שונים. אנו ארגון גלוי שיש לו כמה סודות (דרכי זיהוי פנימיות, שיטות הדרכה וכד'), אך אין בין סודות אלה לבין המיתוסים באינטרנט דבר וחצי דבר.
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-lg border border-slate-800 overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full text-right p-5 flex items-center justify-between hover:bg-slate-800/50 transition-colors">
+                        <span class="font-bold text-sm md:text-base text-slate-200">האם הבנייה החופשית היא כת או דת?</span>
+                        <span class="text-masonGold text-xl shrink-0 transition-transform duration-300 transform">+</span>
+                    </button>
+                    <div class="faq-content hidden p-5 pt-0 text-xs md:text-sm text-slate-400 leading-relaxed border-t border-slate-800/50">
+                        לא נכון. הבנייה החופשית מעודדת את הבונה החופשי להאמין, אך אינה מגדירה עבורו מיהו האל ואינה עוסקת כלל בדת במהלך פגישותיה. תחת הבנייה החופשית מתקבצים אנשים מדתות שונות (יהודים, נוצרים, מוסלמים, בודהיסטים ועוד), כולם נמצאים בכפיפה אחת ובשוויון מלא במה שמכונה "על הפלס".
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-lg border border-slate-800 overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full text-right p-5 flex items-center justify-between hover:bg-slate-800/50 transition-colors">
+                        <span class="font-bold text-sm md:text-base text-slate-200">האם נשים יכולות להצטרף לבנייה החופשית בישראל?</span>
+                        <span class="text-masonGold text-xl shrink-0 transition-transform duration-300 transform">+</span>
+                    </button>
+                    <div class="faq-content hidden p-5 pt-0 text-xs md:text-sm text-slate-400 leading-relaxed border-t border-slate-800/50">
+                        הלשכה הגדולה למדינת ישראל נשארת במסגרת הגברית שלה ופועלת על פי חוקתה ומסורתה. עם זאת, קיים מהלך נפרד: אנו מסייעים לנשים שמעוניינות בכך להתארגן ולהקים מסגרת נפרדת ועצמאית לחלוטין של בנייה חופשית לנשים בישראל, הפועלת תחת חסות ארגון נשי בריטי מוביל.
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-lg border border-slate-800 overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full text-right p-5 flex items-center justify-between hover:bg-slate-800/50 transition-colors">
+                        <span class="font-bold text-sm md:text-base text-slate-200">מדוע הבנייה החופשית אינה עוסקת בפוליטיקה בלשכה?</span>
+                        <span class="text-masonGold text-xl shrink-0 transition-transform duration-300 transform">+</span>
+                    </button>
+                    <div class="faq-content hidden p-5 pt-0 text-xs md:text-sm text-slate-400 leading-relaxed border-t border-slate-800/50">
+                        בתוך "הלשכה" חל איסור מוחלט לעסוק בפוליטיקה מפלגתית או בנושאים דתיים מעוררי מחלוקת. הבנייה החופשית מושתתת על המאחד ולא על המפצל. זהו ערך יסוד המאפשר לאנשים מדעות פוליטיות שונות ומנוגדות לשבת יחד כאחים ולמצוא אחדות אנושית מעל השבטיות היומיומית.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom CTA / Registration Link -->
+    <section class="py-20 bg-gradient-to-t from-masonNavy via-slate-950 to-slate-950 border-t border-slate-900 text-center relative overflow-hidden">
+        <div class="max-w-3xl mx-auto px-4 relative z-10">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">מוכן לעשות את הצעד הראשון?</h2>
+            <p class="text-slate-400 max-w-xl mx-auto text-sm md:text-base mb-10">הצטרפות ללשכה היא תהליך הדרגתי של בחירה הדדית. אנו מזמינים אותך להשאיר פרטים ראשוניים בטופס הדיגיטלי שלנו.</p>
+            
+            <a href="https://forms.gle/kqsT6fXP2uafX4Nt5" target="_blank" rel="noopener noreferrer" class="inline-block bg-masonGold hover:bg-masonLightGold text-masonNavy font-bold px-12 py-4 rounded-lg text-lg transition-all duration-300 transform hover:-translate-y-1 shadow-xl shadow-masonGold/20">
+                מעבר לטופס הרשמה בגוגל פורמס
+            </a>
+            
+            <p class="text-xs text-slate-500 mt-4">הקישור יוביל אותך ישירות לטופס המתעניינים הרשמי של לשכת נחשון 88</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-masonDarkNavy text-slate-400 border-t border-masonGold/10 py-12 text-sm">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8 mb-8">
+            <!-- Col 1: Contact -->
+            <div>
+                <h4 class="text-white font-bold mb-4">נציגי ועדת קבלת אחים</h4>
+                <ul class="space-y-3 text-xs">
+                    <li>
+                        <strong class="text-masonGold">שמואל רודריגו רוזנטל:</strong> 
+                        <a href="tel:+972548877839" class="hover:text-masonGold transition-colors font-mono ml-1" dir="ltr">+972 54-887-7839</a>
+                    </li>
+                    <li>
+                        <strong class="text-masonGold">יובל גריסריו:</strong> 
+                        <a href="tel:+972544510582" class="hover:text-masonGold transition-colors font-mono ml-1" dir="ltr">+972 54-451-0582</a>
+                    </li>
+                    <li>
+                        <strong class="text-masonGold">כתובת מייל רשמית:</strong> 
+                        <a href="mailto:lodge@nahshon.org" class="hover:text-masonGold transition-colors">lodge@nahshon.org</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Col 2: Info -->
+            <div>
+                <h4 class="text-white font-bold mb-4">מידע וכתובת</h4>
+                <ul class="space-y-3 text-xs">
+                    <li><strong class="text-masonGold">מיקום ההיכל:</strong> רחוב בן גוריון 11, בני ברק</li>
+                    <li><strong class="text-masonGold">זמני התכנסות:</strong> יום ה' בשבוע השלישי לכל חודש קלנדרי</li>
+                    <li><strong class="text-masonGold">אתר הלשכה הגדולה:</strong> <a href="https://freemasonry.org.il" target="_blank" rel="noopener noreferrer" class="hover:text-masonGold underline">freemasonry.org.il</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Motto -->
+            <div class="flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <img src="assets/nahshon88-emblem.png" alt="לוגו לשכת נחשון 88" class="w-10 h-10 rounded-full border border-masonGold bg-masonDarkNavy object-contain" onerror="this.style.display='none';">
+                        <img src="assets/grand-lodge-israel.png" alt="לוגו הלשכה הגדולה למדינת ישראל" class="w-10 h-10 rounded-full border border-masonGold/40 bg-white object-contain" onerror="this.style.display='none';">
+                        <h4 class="text-white font-bold">לשכת נחשון מס' 88</h4>
+                    </div>
+                    <p class="text-xs text-slate-500 italic leading-relaxed">
+                        "אדם שבונה את עצמו ביושר, באחווה ובעזרה לזולת - משתתף בבניית עולם טוב יותר."
+                    </p>
+                </div>
+                <p class="text-[10px] text-slate-600 mt-4 md:mt-0">© 2026 כל הזכויות שמורות ללשכת נחשון מס' 88, תחת חסות הלשכה הגדולה למדינת ישראל של בונים חופשיים קדמונים ומקובלים.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- סקריפט לניהול אקורדיון השאלות הנפוצות ותיבת ההודעות -->
+    <script>
+        function toggleFaq(button) {
+            try {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('span:last-child');
+                if (!content || !icon) return;
+
+                if (content.classList.contains('hidden')) {
+                    content.classList.remove('hidden');
+                    icon.textContent = '−';
+                    icon.style.transform = 'rotate(180deg)';
+                } else {
+                    content.classList.add('hidden');
+                    icon.textContent = '+';
+                    icon.style.transform = 'rotate(0deg)';
+                }
+            } catch (error) {
+                console.error('שגיאה בפתיחה או סגירה של שאלה:', error);
+            }
+        }
+
+        function openMessageBox(message) {
+            try {
+                const box = document.getElementById('custom-message-box');
+                const textEl = document.getElementById('custom-message-text');
+                if (box && textEl) {
+                    textEl.textContent = message;
+                    box.classList.remove('hidden');
+                }
+            } catch (error) {
+                console.error('שגיאה בפתיחת תיבת ההודעה:', error);
+            }
+        }
+
+        function closeMessageBox() {
+            try {
+                const box = document.getElementById('custom-message-box');
+                if (box) {
+                    box.classList.add('hidden');
+                }
+            } catch (error) {
+                console.error('שגיאה בסגירת תיבת ההודעה:', error);
+            }
+        }
+    </script>
+</body>
+</html>
